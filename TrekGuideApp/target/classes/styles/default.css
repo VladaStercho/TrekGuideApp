@@ -1,0 +1,326 @@
+/* ============================================================================
+   DEFAULT THEME - Стандартна світла тема
+   ============================================================================ */
+
+/* === ЗАГАЛЬНІ СТИЛІ === */
+.root {
+    -fx-background-color: #f5f5f5;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 14px;
+}
+
+/* === ПАНЕЛІ === */
+.grid-pane, .border-pane, .vbox, .hbox {
+    -fx-background-color: #ffffff;
+}
+
+/* === МІТКИ (Labels) === */
+.label {
+    -fx-text-fill: #333333;
+    -fx-font-size: 14px;
+}
+
+/* === КНОПКИ === */
+.button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.button:hover {
+    -fx-background-color: #45a049;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);
+}
+
+.button:pressed {
+    -fx-background-color: #3d8b40;
+    -fx-translate-y: 1px;
+}
+
+/* Кнопка "Назад" */
+.back-button {
+    -fx-background-color: #9E9E9E;
+}
+
+.back-button:hover {
+    -fx-background-color: #757575;
+}
+
+/* Кнопка дії (action) */
+.action-button {
+    -fx-background-color: #2196F3;
+    -fx-min-width: 150px;
+}
+
+.action-button:hover {
+    -fx-background-color: #1976D2;
+}
+
+/* === ТЕКСТОВІ ПОЛЯ === */
+.text-field, .password-field, .text-area {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px 12px;
+    -fx-text-fill: #333333;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused, .password-field:focused, .text-area:focused {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(76, 175, 80, 0.3), 5, 0, 0, 0);
+}
+
+.text-area {
+    -fx-pref-height: 150px;
+}
+
+/* === ComboBox === */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 2px;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #333333;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: #e8f5e9;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.combo-box .arrow {
+    -fx-background-color: #333333;
+}
+
+.theme-combo {
+    -fx-pref-width: 200px;
+}
+
+/* === MenuBar === */
+.menu-bar {
+    -fx-background-color: #2196F3;
+    -fx-padding: 5px 0;
+}
+
+.menu-bar .menu {
+    -fx-background-color: transparent;
+}
+
+.menu-bar .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 15px;
+}
+
+.menu-bar .menu:hover {
+    -fx-background-color: #1976D2;
+}
+
+.menu-bar .menu:showing {
+    -fx-background-color: #1976D2;
+}
+
+.context-menu {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+}
+
+.menu-item {
+    -fx-background-color: white;
+    -fx-padding: 8px 20px;
+}
+
+.menu-item:focused {
+    -fx-background-color: #e3f2fd;
+}
+
+.menu-item .label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: normal;
+}
+
+/* === TableView === */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.table-view .column-header {
+    -fx-background-color: #f5f5f5;
+    -fx-border-color: #cccccc;
+    -fx-padding: 10px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: #eeeeee;
+    -fx-padding: 5px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fafafa;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #e3f2fd;
+    -fx-text-fill: #333333;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #f5f5f5;
+}
+
+.table-cell {
+    -fx-text-fill: #333333;
+    -fx-padding: 8px;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #1976D2;
+}
+
+/* === ScrollBar === */
+.scroll-bar {
+    -fx-background-color: #f5f5f5;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #cccccc;
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #999999;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #f5f5f5;
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+
+/* === Separator === */
+.separator {
+    -fx-background-color: #e0e0e0;
+}
+
+/* === ПРОФІЛЬ === */
+.profile-container {
+    -fx-background-color: #ffffff;
+}
+
+.profile-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2196F3;
+}
+
+.profile-section {
+    -fx-background-color: #fafafa;
+    -fx-padding: 15px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.info-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #666666;
+}
+
+.info-value {
+    -fx-text-fill: #333333;
+    -fx-font-size: 14px;
+}
+
+.info-grid {
+    -fx-padding: 10px;
+}
+
+.profile-input {
+    -fx-pref-width: 250px;
+}
+
+/* === ПОВІДОМЛЕННЯ === */
+.message-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+    -fx-wrap-text: true;
+}
+
+.success-message {
+    -fx-text-fill: #4CAF50;
+    -fx-background-color: #e8f5e9;
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 1px;
+}
+
+.error-message {
+    -fx-text-fill: #f44336;
+    -fx-background-color: #ffebee;
+    -fx-border-color: #f44336;
+    -fx-border-width: 1px;
+}
+
+/* === LOGIN/REGISTER FORMS === */
+.form-container {
+    -fx-background-color: white;
+    -fx-padding: 30px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+
+.form-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2196F3;
+}
+
+/* === MODAL WINDOWS === */
+.modal-container {
+    -fx-background-color: white;
+    -fx-padding: 20px;
+}
